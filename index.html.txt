@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exclusive Deal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+    .container { max-width:600px; margin:60px auto; background:#fff; padding:40px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center; }
+    h1 { color:#333; }
+    p { color:#555; line-height:1.5; }
+    .btn { display:inline-block; margin-top:20px; padding:15px 30px; font-size:18px; color:#fff; background:#007bff; border-radius:8px; text-decoration:none; transition:0.3s; }
+    .btn:hover { background:#0056b3; }
+    footer { margin-top:30px; font-size:13px; color:#888; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Limited Time Offer</h1>
+    <p>Discover amazing rewards waiting for you. Click below to unlock your deal instantly.</p>
+    <a href="https://vhypmrb.vipdatings-click.com/k6ymmxq?s1=S" class="btn">Continue</a>
+    <footer>© 2025 | Privacy Policy</footer>
+  </div>
+</body>
+</html>
